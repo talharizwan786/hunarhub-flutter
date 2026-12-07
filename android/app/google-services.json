@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "589626392085",
+    "project_id": "hunarhub-app",
+    "storage_bucket": "hunarhub-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589626392085:android:5c851e2f3c28170aeb181c",
+        "android_client_info": {
+          "package_name": "com.example.hunarhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsEtQCVgTjCmADEMXktqGVzVVBYA9F-YE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
